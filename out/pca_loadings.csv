@@ -1,0 +1,18 @@
+,PC1,PC2,PC3
+shape_g:Angular,-0.04,0.059,0.022
+shape_g:Elongated,0.126,-0.272,-0.064
+shape_g:Fireball,-0.042,-0.136,-0.008
+shape_g:Formation,0.355,0.029,-0.011
+shape_g:Light,-0.292,-0.309,-0.355
+shape_g:Other/Unknown,0.37,0.075,-0.216
+shape_g:Round,-0.065,0.355,0.458
+tod:Late night (0-5),-0.353,-0.103,-0.28
+tod:Morning (6-11),-0.187,0.147,0.289
+tod:Afternoon (12-17),0.004,0.14,0.236
+tod:Evening (18-20),-0.059,0.408,-0.208
+tod:Night (21-23),0.405,-0.398,0.079
+season:Fall,-0.347,-0.23,0.296
+season:Spring,0.151,0.014,0.186
+season:Summer,0.321,-0.061,-0.049
+season:Winter,-0.128,0.294,-0.432
+log_per100k,0.195,0.395,-0.185

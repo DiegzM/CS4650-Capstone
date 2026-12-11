@@ -1,0 +1,521 @@
+{
+ "raw_rows": 5177,
+ "swapped_dates": 2219,
+ "date_order_violations": 0,
+ "date_min": "2016-01-01",
+ "date_max": "2016-12-21",
+ "dupes_removed": 17,
+ "canada_rows": 150,
+ "us_rows": 5010,
+ "explained": 267,
+ "national_per100k": 1.55,
+ "spearman_raw_vs_unexpl": 0.998,
+ "spearman_pc_vs_area": 0.034,
+ "spearman_raw_count_vs_pop": 0.88,
+ "corr_count_pop": 0.854,
+ "pca_var": [
+  0.148,
+  0.14,
+  0.13
+ ],
+ "silhouette": {
+  "2": 0.243,
+  "3": 0.262,
+  "4": 0.261,
+  "5": 0.287,
+  "6": 0.272,
+  "7": 0.307,
+  "8": 0.293
+ },
+ "inertia": {
+  "1": 355.7,
+  "2": 267.0,
+  "3": 207.7,
+  "4": 162.6,
+  "5": 137.7,
+  "6": 116.3,
+  "7": 95.0,
+  "8": 83.3
+ },
+ "silhouette_raw17": {
+  "2": 0.088,
+  "3": 0.079,
+  "4": 0.08,
+  "5": 0.078
+ },
+ "K": 3,
+ "ari_kmeans_vs_ward": 0.683,
+ "bootstrap_ari": 0.43,
+ "clusters": {
+  "0": {
+   "members": [
+    "AK",
+    "AZ",
+    "CO",
+    "CT",
+    "HI",
+    "ID",
+    "KS",
+    "ME",
+    "MO",
+    "MT",
+    "NH",
+    "NM",
+    "NV",
+    "OR",
+    "PA",
+    "SC",
+    "TN",
+    "VT",
+    "WA"
+   ],
+   "n": 19,
+   "high": {
+    "log_per100k": 0.85,
+    "tod:Evening (18-20)": 0.66,
+    "season:Winter": 0.65,
+    "shape_g:Other/Unknown": 0.37,
+    "tod:Late night (0-5)": 0.22
+   },
+   "low": {
+    "season:Fall": -0.66,
+    "tod:Night (21-23)": -0.45,
+    "tod:Morning (6-11)": -0.21,
+    "shape_g:Elongated": -0.19
+   },
+   "median_per100k": 3.04
+  },
+  "1": {
+   "members": [
+    "DE",
+    "FL",
+    "MD",
+    "NC",
+    "ND",
+    "NE",
+    "SD",
+    "VA",
+    "WY"
+   ],
+   "n": 9,
+   "high": {
+    "shape_g:Round": 1.41,
+    "tod:Morning (6-11)": 1.13,
+    "season:Fall": 0.66,
+    "tod:Afternoon (12-17)": 0.32,
+    "shape_g:Fireball": 0.18
+   },
+   "low": {
+    "shape_g:Light": -0.93,
+    "tod:Night (21-23)": -0.69,
+    "shape_g:Elongated": -0.68,
+    "shape_g:Other/Unknown": -0.59
+   },
+   "median_per100k": 1.64
+  },
+  "2": {
+   "members": [
+    "AL",
+    "AR",
+    "CA",
+    "GA",
+    "IA",
+    "IL",
+    "IN",
+    "KY",
+    "LA",
+    "MA",
+    "MI",
+    "MN",
+    "MS",
+    "NJ",
+    "NY",
+    "OH",
+    "OK",
+    "RI",
+    "TX",
+    "UT",
+    "WI",
+    "WV"
+   ],
+   "n": 22,
+   "high": {
+    "tod:Night (21-23)": 0.67,
+    "shape_g:Elongated": 0.45,
+    "shape_g:Light": 0.37,
+    "season:Fall": 0.3,
+    "shape_g:Formation": 0.07
+   },
+   "low": {
+    "log_per100k": -0.66,
+    "tod:Evening (18-20)": -0.6,
+    "shape_g:Round": -0.44,
+    "season:Winter": -0.44
+   },
+   "median_per100k": 1.24
+  }
+ },
+ "closest_pairs": [
+  [
+   "IL",
+   "MA",
+   0.29
+  ],
+  [
+   "RI",
+   "WI",
+   0.34
+  ],
+  [
+   "MN",
+   "RI",
+   0.37
+  ],
+  [
+   "MN",
+   "WI",
+   0.37
+  ],
+  [
+   "IN",
+   "WI",
+   0.39
+  ],
+  [
+   "ID",
+   "WA",
+   0.43
+  ],
+  [
+   "LA",
+   "NY",
+   0.46
+  ],
+  [
+   "KS",
+   "MO",
+   0.46
+  ]
+ ],
+ "nearest": {
+  "AK": "SD",
+  "AL": "KS",
+  "AR": "IA",
+  "AZ": "CT",
+  "CA": "IN",
+  "CO": "OR",
+  "CT": "ME",
+  "DE": "WY",
+  "FL": "NC",
+  "GA": "TX",
+  "HI": "MO",
+  "IA": "AR",
+  "ID": "WA",
+  "IL": "MA",
+  "IN": "WI",
+  "KS": "MO",
+  "KY": "OK",
+  "LA": "NY",
+  "MA": "IL",
+  "MD": "SD",
+  "ME": "NM",
+  "MI": "OH",
+  "MN": "RI",
+  "MO": "KS",
+  "MS": "OK",
+  "MT": "MO",
+  "NC": "FL",
+  "ND": "WY",
+  "NE": "GA",
+  "NH": "CO",
+  "NJ": "IN",
+  "NM": "ME",
+  "NV": "WA",
+  "NY": "LA",
+  "OH": "MI",
+  "OK": "TX",
+  "OR": "CO",
+  "PA": "MT",
+  "RI": "WI",
+  "SC": "CA",
+  "SD": "MD",
+  "TN": "CT",
+  "TX": "OK",
+  "UT": "WV",
+  "VA": "OR",
+  "VT": "ME",
+  "WA": "ID",
+  "WI": "RI",
+  "WV": "UT",
+  "WY": "FL"
+ },
+ "shape_mix": {
+  "Round": 27.5,
+  "Light": 23.8,
+  "Other/Unknown": 17.0,
+  "Angular": 15.1,
+  "Fireball": 8.5,
+  "Elongated": 4.3,
+  "Formation": 3.9
+ },
+ "tod_mix": {
+  "Night (21-23)": 38.3,
+  "Evening (18-20)": 25.3,
+  "Late night (0-5)": 17.7,
+  "Afternoon (12-17)": 10.3,
+  "Morning (6-11)": 8.4
+ },
+ "season_mix": {
+  "Summer": 30.6,
+  "Fall": 28.5,
+  "Spring": 21.7,
+  "Winter": 19.2
+ },
+ "top_pc": [
+  [
+   "ME",
+   67,
+   5.03,
+   3.24,
+   2.51,
+   4.11,
+   2
+  ],
+  [
+   "AK",
+   37,
+   4.99,
+   3.21,
+   2.26,
+   4.42,
+   1
+  ],
+  [
+   "MT",
+   43,
+   4.12,
+   2.65,
+   1.92,
+   3.58,
+   3
+  ],
+  [
+   "ID",
+   69,
+   4.1,
+   2.64,
+   2.05,
+   3.34,
+   4
+  ],
+  [
+   "OR",
+   156,
+   3.81,
+   2.45,
+   2.08,
+   2.87,
+   5
+  ],
+  [
+   "NH",
+   50,
+   3.75,
+   2.41,
+   1.79,
+   3.18,
+   6
+  ],
+  [
+   "NM",
+   73,
+   3.51,
+   2.26,
+   1.77,
+   2.84,
+   8
+  ],
+  [
+   "CO",
+   191,
+   3.45,
+   2.22,
+   1.92,
+   2.56,
+   7
+  ],
+  [
+   "AZ",
+   220,
+   3.17,
+   2.04,
+   1.78,
+   2.33,
+   10
+  ],
+  [
+   "VT",
+   19,
+   3.04,
+   1.96,
+   1.18,
+   3.06,
+   9
+  ]
+ ],
+ "bottom_pc": [
+  [
+   "TX",
+   139,
+   0.5,
+   0.32
+  ],
+  [
+   "NE",
+   16,
+   0.84,
+   0.54
+  ],
+  [
+   "AL",
+   46,
+   0.95,
+   0.61
+  ],
+  [
+   "LA",
+   46,
+   0.98,
+   0.63
+  ],
+  [
+   "NY",
+   200,
+   1.01,
+   0.65
+  ]
+ ],
+ "top_area": [
+  [
+   "RI",
+   29,
+   28.05,
+   12
+  ],
+  [
+   "NJ",
+   125,
+   17.0,
+   32
+  ],
+  [
+   "MA",
+   105,
+   13.46,
+   28
+  ],
+  [
+   "CT",
+   65,
+   13.42,
+   20
+  ],
+  [
+   "MD",
+   98,
+   10.1,
+   25
+  ],
+  [
+   "DE",
+   16,
+   8.21,
+   23
+  ],
+  [
+   "FL",
+   338,
+   6.3,
+   24
+  ],
+  [
+   "NH",
+   50,
+   5.58,
+   6
+  ],
+  [
+   "HI",
+   28,
+   4.36,
+   18
+  ],
+  [
+   "NC",
+   210,
+   4.32,
+   17
+  ]
+ ],
+ "top_raw": [
+  [
+   "CA",
+   545,
+   34
+  ],
+  [
+   "FL",
+   338,
+   24
+  ],
+  [
+   "AZ",
+   220,
+   9
+  ],
+  [
+   "WA",
+   214,
+   11
+  ],
+  [
+   "NC",
+   210,
+   17
+  ]
+ ],
+ "sig_high": [
+  "AK",
+  "AZ",
+  "CO",
+  "ID",
+  "ME",
+  "MT",
+  "NC",
+  "NH",
+  "NM",
+  "NV",
+  "OR",
+  "RI",
+  "UT",
+  "VT",
+  "WA",
+  "WI"
+ ],
+ "sig_low": [
+  "AL",
+  "CA",
+  "GA",
+  "IL",
+  "IN",
+  "KY",
+  "LA",
+  "MS",
+  "NE",
+  "NY",
+  "OH",
+  "OK",
+  "TX",
+  "VA"
+ ]
+}

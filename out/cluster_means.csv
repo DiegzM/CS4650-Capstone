@@ -1,0 +1,4 @@
+cluster,shape_g:Angular,shape_g:Elongated,shape_g:Fireball,shape_g:Formation,shape_g:Light,shape_g:Other/Unknown,shape_g:Round,tod:Late night (0-5),tod:Morning (6-11),tod:Afternoon (12-17),tod:Evening (18-20),tod:Night (21-23),season:Fall,season:Spring,season:Summer,season:Winter,log_per100k
+0,0.158,0.036,0.072,0.038,0.248,0.179,0.269,0.197,0.077,0.094,0.283,0.35,0.254,0.205,0.312,0.228,1.002
+1,0.151,0.026,0.083,0.032,0.193,0.145,0.37,0.177,0.12,0.113,0.256,0.335,0.34,0.218,0.274,0.168,0.495
+2,0.151,0.049,0.079,0.039,0.268,0.163,0.251,0.182,0.075,0.102,0.222,0.42,0.317,0.215,0.308,0.16,0.246

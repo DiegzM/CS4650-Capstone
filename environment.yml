@@ -2,12 +2,12 @@ name: CS4650-Capstone
 channels:
   - defaults
 dependencies:
-  - ipykernel
   - python=3.11
-  - numpy
+  - ipykernel
   - jupyter
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
   - matplotlib
   - seaborn
-  - pandas
-  - scikit-learn
-prefix: /opt/anaconda3/envs/CS4650-Capstone
